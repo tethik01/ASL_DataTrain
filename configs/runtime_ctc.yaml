@@ -1,0 +1,8 @@
+paths:
+  model_path: outputs/best_ctc.pt
+  vocab_json: outputs/vocab.json
+realtime:
+  llm_model: google/flan-t5-small
+  stride: 4
+  tts: true
+  window: 128

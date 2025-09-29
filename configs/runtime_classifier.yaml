@@ -1,0 +1,8 @@
+paths:
+  labels_json: outputs/labels.json
+  model_path: outputs/best.pt
+realtime:
+  llm_model: google/flan-t5-small
+  threshold: 0.5
+  tts: true
+  window: 128
